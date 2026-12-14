@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>All Products | Cheese Heaven</title>
+  <meta name="description" content="Shop mozzarella, cheddar, cheese slices and pizza cheese blends. Delivery in Lahore & Sialkot.">
+  <meta name="theme-color" content="#FFC928">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============ TOP BAR ============ -->
+<div class="topbar">
+  <div class="container d-flex align-items-center justify-content-between">
+    <div class="topbar-info">
+      <span><i class="bi bi-truck"></i> Delivery Only Lahore / Sialkot</span>
+      <span class="topbar-sep" aria-hidden="true">|</span>
+      <span class="topbar-charges">Rs. 200 / 250 Charges</span>
+    </div>
+    <div class="topbar-actions">
+      <a href="shop.html" class="d-none d-md-inline-flex" aria-label="Search"><i class="bi bi-search"></i></a>
+      <a href="account.html" class="d-none d-md-inline-flex" aria-label="My account"><i class="bi bi-person"></i></a>
+      <a href="cart.html" class="cart-link" aria-label="Cart"><i class="bi bi-cart3"></i><span class="cart-count js-cart-count">0</span></a>
+    </div>
+  </div>
+</div>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" id="siteHeader">
+  <div class="container d-flex align-items-center justify-content-between">
+    <a href="index.html" class="brand" aria-label="Cheese Heaven home">
+      <img src="images/logo.png" alt="Cheese Heaven – All Type Of Cheese" width="124" height="50">
+    </a>
+
+    <nav class="main-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html" class="active" aria-current="page">Products</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <form class="header-search" role="search" action="shop.html">
+      <label for="headerSearch" class="visually-hidden">Search for products</label>
+      <input type="search" id="headerSearch" name="q" placeholder="Search for products...">
+      <button type="submit" aria-label="Search"><i class="bi bi-search"></i></button>
+    </form>
+
+    <div class="header-mobile-actions">
+      <button type="button" aria-label="Search" data-bs-toggle="collapse" data-bs-target="#mobileSearch"><i class="bi bi-search"></i></button>
+      <a href="cart.html" class="cart-link" aria-label="Cart"><i class="bi bi-cart3"></i><span class="cart-count js-cart-count">0</span></a>
+      <button type="button" aria-label="Open menu" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu"><i class="bi bi-list"></i></button>
+    </div>
+  </div>
+  <div class="collapse" id="mobileSearch">
+    <div class="container pb-3">
+      <form class="header-search header-search--mobile" role="search" action="shop.html">
+        <label for="mobileSearchInput" class="visually-hidden">Search for products</label>
+        <input type="search" id="mobileSearchInput" name="q" placeholder="Search for products...">
+        <button type="submit" aria-label="Search"><i class="bi bi-search"></i></button>
+      </form>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile menu -->
+<div class="offcanvas offcanvas-end mobile-menu" tabindex="-1" id="mobileMenu" aria-labelledby="mobileMenuLabel">
+  <div class="offcanvas-header">
+    <img src="images/logo.png" alt="Cheese Heaven" width="110" height="44" id="mobileMenuLabel">
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+  </div>
+  <div class="offcanvas-body">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="shop.html" class="active" aria-current="page">Products</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="account.html">My Account</a></li>
+      <li><a href="cart.html">Cart</a></li>
+    </ul>
+    <p class="mobile-menu-note"><i class="bi bi-truck"></i> Delivery only Lahore / Sialkot<br>Rs. 200 / 250 charges</p>
+  </div>
+</div>
+
+<main>
+  <section class="page-banner">
+    <svg class="banner-deco banner-deco--1" viewBox="0 0 64 48" aria-hidden="true"><path d="M4 40 L44 8 L60 18 L60 40 Z"/><circle cx="44" cy="30" r="4"/><circle cx="28" cy="34" r="3"/></svg>
+    <svg class="banner-deco banner-deco--2" viewBox="0 0 64 48" aria-hidden="true"><path d="M4 40 L44 8 L60 18 L60 40 Z"/><circle cx="40" cy="30" r="3"/></svg>
+    <div class="container">
+      <nav aria-label="Breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="index.html">Home</a></li><li class="breadcrumb-item active" aria-current="page">All Products</li></ol></nav>
+      <h1>All Products</h1>
+      <p>Fresh mozzarella, cheddar, slices and pizza blends – delivered in Lahore &amp; Sialkot.</p>
+    </div>
+  </section>
+
+  <section class="section shop-section">
+    <div class="container">
+      <div class="shop-layout">
+
+        <!-- Filters (sidebar on desktop, offcanvas on mobile) -->
+        <aside class="offcanvas-lg offcanvas-start shop-filters" tabindex="-1" id="shopFilters" aria-labelledby="shopFiltersLabel">
+          <div class="offcanvas-header">
+            <h2 class="offcanvas-title" id="shopFiltersLabel">Filters</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#shopFilters" aria-label="Close filters"></button>
+          </div>
+          <div class="offcanvas-body">
+           <div class="filter-panel">
+            <div class="filter-block">
+              <label for="shopSearch" class="filter-title">Search</label>
+              <div class="filter-search">
+                <i class="bi bi-search"></i>
+                <input type="search" id="shopSearch" placeholder="Mozzarella, slices...">
+              </div>
+            </div>
+
+            <div class="filter-block">
+              <h3 class="filter-title">Category</h3>
+              <ul class="filter-list">
+              <li><label class="check-row"><input type="checkbox" class="js-filter-cat" value="mozzarella"><span class="check-box"></span><span class="check-label">Mozzarella</span><span class="check-count">2</span></label></li>
+              <li><label class="check-row"><input type="checkbox" class="js-filter-cat" value="cheddar"><span class="check-box"></span><span class="check-label">Cheddar</span><span class="check-count">2</span></label></li>
+              <li><label class="check-row"><input type="checkbox" class="js-filter-cat" value="slices"><span class="check-box"></span><span class="check-label">Cheese Slices</span><span class="check-count">4</span></label></li>
+              <li><label class="check-row"><input type="checkbox" class="js-filter-cat" value="shredded"><span class="check-box"></span><span class="check-label">Shredded</span><span class="check-count">2</span></label></li>
+              <li><label class="check-row"><input type="checkbox" class="js-filter-cat" value="blends"><span class="check-box"></span><span class="check-label">Pizza Blends</span><span class="check-count">2</span></label></li>
+              </ul>
+            </div>
+
+            <div class="filter-block">
+              <h3 class="filter-title">Pack Size</h3>
+              <div class="chip-group">
+              <label class="chip"><input type="checkbox" class="js-filter-weight" value="200gm"><span>200gm</span></label>
+              <label class="chip"><input type="checkbox" class="js-filter-weight" value="1kg"><span>1kg</span></label>
+              <label class="chip"><input type="checkbox" class="js-filter-weight" value="2kg"><span>2kg</span></label>
+              </div>
+            </div>
+
+            <div class="filter-block">
+              <h3 class="filter-title">Price</h3>
+              <ul class="filter-list">
+                <li><label class="check-row"><input type="radio" name="price" class="js-filter-price" value="all" checked><span class="check-box check-box--radio"></span><span class="check-label">All prices</span></label></li>
+                <li><label class="check-row"><input type="radio" name="price" class="js-filter-price" value="0-1000"><span class="check-box check-box--radio"></span><span class="check-label">Under Rs. 1,000</span></label></li>
+                <li><label class="check-row"><input type="radio" name="price" class="js-filter-price" value="1000-2000"><span class="check-box check-box--radio"></span><span class="check-label">Rs. 1,000 – 2,000</span></label></li>
+                <li><label class="check-row"><input type="radio" name="price" class="js-filter-price" value="2000-99999"><span class="check-box check-box--radio"></span><span class="check-label">Above Rs. 2,000</span></label></li>
+              </ul>
+            </div>
+
+            <button type="button" class="btn-outline-pill w-100 js-filter-reset"><i class="bi bi-arrow-counterclockwise"></i> Reset filters</button>
+
+            <div class="filter-note">
+              <i class="bi bi-truck"></i>
+              <p><strong>Delivery only Lahore / Sialkot</strong>Rs. 200 Lahore, Rs. 250 Sialkot</p>
+            </div>
+           </div>
+          </div>
+        </aside>
+
+        <!-- Products -->
+        <div class="shop-main">
+          <div class="shop-toolbar">
+            <p class="shop-count"><span id="shopCount">12</span> products</p>
+            <div class="shop-toolbar-actions">
+              <button type="button" class="btn-filter-toggle d-lg-none" data-bs-toggle="offcanvas" data-bs-target="#shopFilters"><i class="bi bi-sliders"></i> Filters</button>
+              <label for="shopSort" class="visually-hidden">Sort products</label>
+              <select id="shopSort" class="shop-sort">
+                <option value="popular">Sort: Popular</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="name">Name: A to Z</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="product-grid shop-grid" id="shopGrid">
+          <div class="shop-item" data-popular="0">
+            <article class="product-card" data-id="pizza-cheese-mix-1kg" data-name="Pizza Cheese Mix" data-weight="1kg" data-price="1400" data-img="images/pizza-cheese-mix.jpg" data-category="blends">
+              <button class="wish-btn" type="button" aria-label="Add Pizza Cheese Mix 1kg to wishlist"><i class="bi bi-heart"></i></button>
+              <a href="product.html" class="product-thumb"><img src="images/pizza-cheese-mix.jpg" alt="Pizza Cheese Mix in a bowl" loading="lazy" width="344" height="288"></a>
+              <div class="product-body">
+                <h3 class="product-title"><a href="product.html">Pizza Cheese Mix</a></h3>
+                <span class="product-weight">1kg</span>
+                <p class="product-price">Rs. 1,400</p>
+                <button type="button" class="btn-cart js-add-cart"><i class="bi bi-cart3"></i> Add to Cart</button>
+              </div>
+            </article>
+          </div>
+          <div class="shop-item" data-popular="1">
+            <article class="product-card" data-id="mozzarella-block-1kg" data-name="Mozzarella Block" data-weight="1kg" data-price="1550" data-img="images/mozzarella-block.jpg" data-category="mozzarella">
+              <button class="wish-btn" type="button" aria-label="Add Mozzarella Block 1kg to wishlist"><i class="bi bi-heart"></i></button>
+              <a href="product.html" class="product-thumb"><img src="images/mozzarella-block.jpg" alt="Mozzarella cheese block" loading="lazy" width="344" height="288"></a>
+              <div class="product-body">
+                <h3 class="product-title"><a href="product.html">Mozzarella Block</a></h3>
+                <span class="product-weight">1kg</span>
+                <p class="product-price">Rs. 1,550</p>
+                <button type="button" class="btn-cart js-add-cart"><i class="bi bi-cart3"></i> Add to Cart</button>
+              </div>
+            </article>
+          </div>
+          <div class="shop-item" data-popular="2">
+            <article class="product-card" data-id="mozzarella-shredded-dice-1kg" data-name="Mozzarella Shredded Dice" data-weight="1kg" data-price="1600" data-img="images/mozzarella-shredded-dice.jpg" data-category="shredded">
+              <button class="wish-btn" type="button" aria-label="Add Mozzarella Shredded Dice 1kg to wishlist"><i class="bi bi-heart"></i></button>
+              <a href="product.html" class="product-thumb"><img src="images/mozzarella-shredded-dice.jpg" alt="Mozzarella shredded dice in a bowl" loading="lazy" width="344" height="288"></a>
+              <div class="product-body">
+                <h3 class="product-title"><a href="product.html">Mozzarella Shredded Dice</a></h3>
+                <span class="product-weight">1kg</span>
+                <p class="product-price">Rs. 1,600</p>
+                <button type="button" class="btn-cart js-add-cart"><i class="bi bi-cart3"></i> Add to Cart</button>
+              </div>
+            </article>
+          </div>
+          <div class="shop-item" data-popular="3">
+            <article class="product-card" data-id="classic-shredded-1kg" data-name="Classic Shredded" data-weight="1kg" data-price="1800" data-img="images/classic-shredded.jpg" data-category="shredded">
+              <button class="wish-btn" type="button" aria-label="Add Classic Shredded 1kg to wishlist"><i class="bi bi-heart"></i></button>
+              <a href="product.html" class="product-thumb"><img src="images/classic-shredded.jpg" alt="Classic shredded cheese in a bowl" loading="lazy" width="344" height="288"></a>
+              <div class="product-body">
+                <h3 class="product-title"><a href="product.html">Classic Shredded</a></h3>
+                <span class="product-weight">1kg</span>
+                <p class="product-price">Rs. 1,800</p>
+                <button type="button" class="btn-cart js-add-cart"><i class="bi bi-cart3"></i> Add to Cart</button>
+              </div>
+            </article>
+          </div>
+          <div class="shop-item" data-popular="4">
+            <article class="product-card" data-id="cheese-shredded-70-30-2kg" data-name="Cheese Shredded 70/30" data-weight="2kg" data-price="2750" data-img="images/cheese-shredded-70-30.jpg" data-category="blends">
+              <button class="wish-btn" type="button" aria-label="Add Cheese Shredded 70/30 2kg to wishlist"><i class="bi bi-heart"></i></button>
+              <a href="product.html" class="product-thumb"><img src="images/cheese-shredded-70-30.jpg" alt="Cheese shredded 70/30 blend in a bowl" loading="lazy" width="344" height="288"></a>
+              <div class="product-body">
+                <h3 class="product-title"><a href="product.html">Cheese Shredded 70/30</a></h3>
+                <span class="product-weight">2kg</span>
+                <p class="product-price">Rs. 2,750</p>
+                <button type="button" class="btn-cart js-add-cart"><i class="bi bi-cart3"></i> Add to Cart</button>
+              </div>
+            </article>
+          </div>
+          <div class="shop-item" data-popular="5">
+            <article class="product-card" data-id="cheddar-block-1kg" data-name="Cheddar Block" data-weight="1kg" data-price="1350" data-img="images/cheddar-block.jpg" data-category="cheddar">
+              <button class="wish-btn" type="button" aria-label="Add Cheddar Block 1kg to wishlist"><i class="bi bi-heart"></i></button>
+              <a href="product.html" class="product-thumb"><img src="images/cheddar-block.jpg" alt="Cheddar cheese block" loading="lazy" width="344" height="288"></a>
+              <div class="product-body">
+                <h3 class="product-title"><a href="product.html">Cheddar Block</a></h3>
+                <span class="product-weight">1kg</span>
+                <p class="product-price">Rs. 1,350</p>
+                <button type="button" class="btn-cart js-add-cart"><i class="bi bi-cart3"></i> Add to Cart</button>
+              </div>
+            </article>
+          </div>
+          <div class="shop-item" data-popular="6">
+            <article class="product-card" data-id="cheddar-slice-1kg" data-name="Cheddar Slice" data-weight="1kg" data-price="1500" data-img="images/cheddar-slice.jpg" data-category="slices">
+              <button class="wish-btn" type="button" aria-label="Add Cheddar Slice 1kg to wishlist"><i class="bi bi-heart"></i></button>
+              <a href="product.html" class="product-thumb"><img src="images/cheddar-slice.jpg" alt="Stack of cheddar cheese slices" loading="lazy" width="344" height="288"></a>
+              <div class="product-body">
+                <h3 class="product-title"><a href="product.html">Cheddar Slice</a></h3>
+                <span class="product-weight">1kg</span>
+                <p class="product-price">Rs. 1,500</p>
+                <button type="button" class="btn-cart js-add-cart"><i class="bi bi-cart3"></i> Add to Cart</button>
+              </div>
+            </article>
+          </div>
+          <div class="shop-item" data-popular="7">
+            <article class="product-card" data-id="yellow-slice-1kg" data-name="Yellow Slice" data-weight="1kg" data-price="1500" data-img="images/yellow-slice.jpg" data-category="slices">
+              <button class="wish-btn" type="button" aria-label="Add Yellow Slice 1kg to wishlist"><i class="bi bi-heart"></i></button>
+              <a href="product.html" class="product-thumb"><img src="images/yellow-slice.jpg" alt="Stack of yellow cheese slices" loading="lazy" width="344" height="288"></a>
+              <div class="product-body">
+                <h3 class="product-title"><a href="product.html">Yellow Slice</a></h3>
+                <span class="product-weight">1kg</span>
+                <p class="product-price">Rs. 1,500</p>
+                <button type="button" class="btn-cart js-add-cart"><i class="bi bi-cart3"></i> Add to Cart</button>
+              </div>
+            </article>
+          </div>
+          <div class="shop-item" data-popular="8">
+            <article class="product-card" data-id="mozzarella-block-2kg" data-name="Mozzarella Block" data-weight="2kg" data-price="3000" data-img="images/mozzarella-block-2kg.jpg" data-category="mozzarella">
+              <button class="wish-btn" type="button" aria-label="Add Mozzarella Block 2kg to wishlist"><i class="bi bi-heart"></i></button>
+              <a href="product.html" class="product-thumb"><img src="images/mozzarella-block-2kg.jpg" alt="Mozzarella cheese block 2kg" loading="lazy" width="344" height="288"></a>
+              <div class="product-body">
+                <h3 class="product-title"><a href="product.html">Mozzarella Block</a></h3>
+                <span class="product-weight">2kg</span>
+                <p class="product-price">Rs. 3,000</p>
+                <button type="button" class="btn-cart js-add-cart"><i class="bi bi-cart3"></i> Add to Cart</button>
+              </div>
+            </article>
+          </div>
+          <div class="shop-item" data-popular="9">
+            <article class="product-card" data-id="cheddar-block-2kg" data-name="Cheddar Block" data-weight="2kg" data-price="2600" data-img="images/cheddar-block-2kg.jpg" data-category="cheddar">
+              <button class="wish-btn" type="button" aria-label="Add Cheddar Block 2kg to wishlist"><i class="bi bi-heart"></i></button>
+              <a href="product.html" class="product-thumb"><img src="images/cheddar-block-2kg.jpg" alt="Cheddar cheese block 2kg" loading="lazy" width="344" height="288"></a>
+              <div class="product-body">
+                <h3 class="product-title"><a href="product.html">Cheddar Block</a></h3>
+                <span class="product-weight">2kg</span>
+                <p class="product-price">Rs. 2,600</p>
+                <button type="button" class="btn-cart js-add-cart"><i class="bi bi-cart3"></i> Add to Cart</button>
+              </div>
+            </article>
+          </div>
+          <div class="shop-item" data-popular="10">
+            <article class="product-card" data-id="cheddar-slice-200gm" data-name="Cheddar Slice" data-weight="200gm" data-price="450" data-img="images/cheddar-slice-200g.jpg" data-category="slices">
+              <button class="wish-btn" type="button" aria-label="Add Cheddar Slice 200gm to wishlist"><i class="bi bi-heart"></i></button>
+              <a href="product.html" class="product-thumb"><img src="images/cheddar-slice-200g.jpg" alt="Cheddar slices 200 gram pack" loading="lazy" width="344" height="288"></a>
+              <div class="product-body">
+                <h3 class="product-title"><a href="product.html">Cheddar Slice</a></h3>
+                <span class="product-weight">200gm</span>
+                <p class="product-price">Rs. 450</p>
+                <button type="button" class="btn-cart js-add-cart"><i class="bi bi-cart3"></i> Add to Cart</button>
+              </div>
+            </article>
+          </div>
+          <div class="shop-item" data-popular="11">
+            <article class="product-card" data-id="yellow-slice-200gm" data-name="Yellow Slice" data-weight="200gm" data-price="450" data-img="images/yellow-slice-200g.jpg" data-category="slices">
+              <button class="wish-btn" type="button" aria-label="Add Yellow Slice 200gm to wishlist"><i class="bi bi-heart"></i></button>
+              <a href="product.html" class="product-thumb"><img src="images/yellow-slice-200g.jpg" alt="Yellow cheese slices 200 gram pack" loading="lazy" width="344" height="288"></a>
+              <div class="product-body">
+                <h3 class="product-title"><a href="product.html">Yellow Slice</a></h3>
+                <span class="product-weight">200gm</span>
+                <p class="product-price">Rs. 450</p>
+                <button type="button" class="btn-cart js-add-cart"><i class="bi bi-cart3"></i> Add to Cart</button>
+              </div>
+            </article>
+          </div>
+          </div>
+
+          <div class="empty-state" id="shopEmpty" hidden>
+            <span class="empty-icon"><i class="bi bi-search"></i></span>
+            <h2>No products match these filters</h2>
+            <p>Try another category or pack size, or reset the filters.</p>
+            <button type="button" class="btn-primary-pill js-filter-reset">Reset filters</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <img src="images/logo-light.png" alt="Cheese Heaven – All Type Of Cheese" width="124" height="50" loading="lazy">
+      </div>
+
+      <div class="footer-newsletter">
+        <h2>Subscribe to our newsletter</h2>
+        <p>Get updates on new products, special deals and more!</p>
+        <form class="newsletter-form" id="newsletterForm" novalidate>
+          <label for="newsletterEmail" class="visually-hidden">Email address</label>
+          <input type="email" id="newsletterEmail" placeholder="Your email address" required>
+          <button type="submit">Subscribe</button>
+        </form>
+        <p class="newsletter-msg" id="newsletterMsg" role="status"></p>
+      </div>
+
+      <div class="footer-social">
+        <h2>Follow Us</h2>
+        <ul>
+          <li><a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a></li>
+          <li><a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a></li>
+          <li><a href="#" aria-label="TikTok"><i class="bi bi-tiktok"></i></a></li>
+          <li><a href="#" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Products</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <p>&copy; 2026 Cheese Heaven. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ MOBILE BOTTOM NAV ============ -->
+<nav class="bottom-nav" aria-label="Mobile navigation">
+  <a href="index.html"><i class="bi bi-house-door"></i><span>Home</span></a>
+  <a href="shop.html" class="active"><i class="bi bi-box-seam"></i><span>Products</span></a>
+  <a href="cart.html" class="cart-link"><i class="bi bi-cart3"></i><span>Cart</span><span class="cart-count js-cart-count">0</span></a>
+  <a href="#" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu"><i class="bi bi-list"></i><span>Menu</span></a>
+</nav>
+
+<div class="cart-toast" id="cartToast" role="status" aria-live="polite"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

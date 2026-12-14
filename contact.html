@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Contact Us | Cheese Heaven</title>
+  <meta name="description" content="Contact Cheese Heaven for orders, delivery and bulk supply in Lahore & Sialkot.">
+  <meta name="theme-color" content="#FFC928">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============ TOP BAR ============ -->
+<div class="topbar">
+  <div class="container d-flex align-items-center justify-content-between">
+    <div class="topbar-info">
+      <span><i class="bi bi-truck"></i> Delivery Only Lahore / Sialkot</span>
+      <span class="topbar-sep" aria-hidden="true">|</span>
+      <span class="topbar-charges">Rs. 200 / 250 Charges</span>
+    </div>
+    <div class="topbar-actions">
+      <a href="shop.html" class="d-none d-md-inline-flex" aria-label="Search"><i class="bi bi-search"></i></a>
+      <a href="account.html" class="d-none d-md-inline-flex" aria-label="My account"><i class="bi bi-person"></i></a>
+      <a href="cart.html" class="cart-link" aria-label="Cart"><i class="bi bi-cart3"></i><span class="cart-count js-cart-count">0</span></a>
+    </div>
+  </div>
+</div>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" id="siteHeader">
+  <div class="container d-flex align-items-center justify-content-between">
+    <a href="index.html" class="brand" aria-label="Cheese Heaven home">
+      <img src="images/logo.png" alt="Cheese Heaven – All Type Of Cheese" width="124" height="50">
+    </a>
+
+    <nav class="main-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Products</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+
+    <form class="header-search" role="search" action="shop.html">
+      <label for="headerSearch" class="visually-hidden">Search for products</label>
+      <input type="search" id="headerSearch" name="q" placeholder="Search for products...">
+      <button type="submit" aria-label="Search"><i class="bi bi-search"></i></button>
+    </form>
+
+    <div class="header-mobile-actions">
+      <button type="button" aria-label="Search" data-bs-toggle="collapse" data-bs-target="#mobileSearch"><i class="bi bi-search"></i></button>
+      <a href="cart.html" class="cart-link" aria-label="Cart"><i class="bi bi-cart3"></i><span class="cart-count js-cart-count">0</span></a>
+      <button type="button" aria-label="Open menu" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu"><i class="bi bi-list"></i></button>
+    </div>
+  </div>
+  <div class="collapse" id="mobileSearch">
+    <div class="container pb-3">
+      <form class="header-search header-search--mobile" role="search" action="shop.html">
+        <label for="mobileSearchInput" class="visually-hidden">Search for products</label>
+        <input type="search" id="mobileSearchInput" name="q" placeholder="Search for products...">
+        <button type="submit" aria-label="Search"><i class="bi bi-search"></i></button>
+      </form>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile menu -->
+<div class="offcanvas offcanvas-end mobile-menu" tabindex="-1" id="mobileMenu" aria-labelledby="mobileMenuLabel">
+  <div class="offcanvas-header">
+    <img src="images/logo.png" alt="Cheese Heaven" width="110" height="44" id="mobileMenuLabel">
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+  </div>
+  <div class="offcanvas-body">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="shop.html">Products</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
+      <li><a href="account.html">My Account</a></li>
+      <li><a href="cart.html">Cart</a></li>
+    </ul>
+    <p class="mobile-menu-note"><i class="bi bi-truck"></i> Delivery only Lahore / Sialkot<br>Rs. 200 / 250 charges</p>
+  </div>
+</div>
+
+<main>
+  <section class="page-banner">
+    <svg class="banner-deco banner-deco--1" viewBox="0 0 64 48" aria-hidden="true"><path d="M4 40 L44 8 L60 18 L60 40 Z"/><circle cx="44" cy="30" r="4"/><circle cx="28" cy="34" r="3"/></svg>
+    <svg class="banner-deco banner-deco--2" viewBox="0 0 64 48" aria-hidden="true"><path d="M4 40 L44 8 L60 18 L60 40 Z"/><circle cx="40" cy="30" r="3"/></svg>
+    <div class="container">
+      <nav aria-label="Breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="index.html">Home</a></li><li class="breadcrumb-item active" aria-current="page">Contact Us</li></ol></nav>
+      <h1>Contact Us</h1>
+      <p>Questions about an order or bulk supply? We usually reply within an hour.</p>
+    </div>
+  </section>
+
+  <section class="section contact-section">
+    <div class="container">
+      <ul class="contact-cards">
+        <li class="contact-card"><span class="feature-icon"><i class="bi bi-whatsapp"></i></span><h3>WhatsApp / Call</h3><a href="https://wa.me/923244444085" target="_blank" rel="noopener">+92 324 4444085</a></li>
+        <li class="contact-card"><span class="feature-icon"><i class="bi bi-envelope"></i></span><h3>Email</h3><a href="mailto:info@cheeseheaven.pk">info@cheeseheaven.pk</a></li>
+        <li class="contact-card"><span class="feature-icon"><i class="bi bi-geo-alt"></i></span><h3>Delivery Areas</h3><p>Lahore / Sialkot only</p></li>
+        <li class="contact-card"><span class="feature-icon"><i class="bi bi-clock"></i></span><h3>Order Hours</h3><p>Mon – Sat, 10am – 8pm</p></li>
+      </ul>
+
+      <div class="contact-grid">
+        <form class="form-card contact-form" id="contactForm" novalidate>
+          <h2 class="form-card-title">Send us a message</h2>
+          <div class="form-grid">
+            <div class="field">
+              <label for="ctName">Name *</label>
+              <input type="text" id="ctName" required autocomplete="name">
+              <span class="field-error">Enter your name.</span>
+            </div>
+            <div class="field">
+              <label for="ctPhone">Phone *</label>
+              <input type="tel" id="ctPhone" required pattern="03[0-9]{2}-?[0-9]{7}" placeholder="03XX-XXXXXXX" autocomplete="tel">
+              <span class="field-error">Enter a mobile number like 0300-1234567.</span>
+            </div>
+            <div class="field field--full">
+              <label for="ctSubject">Topic</label>
+              <select id="ctSubject">
+                <option>Order question</option>
+                <option>Bulk / restaurant supply</option>
+                <option>Delivery</option>
+                <option>Feedback</option>
+              </select>
+            </div>
+            <div class="field field--full">
+              <label for="ctMessage">Message *</label>
+              <textarea id="ctMessage" rows="5" required></textarea>
+              <span class="field-error">Write your message.</span>
+            </div>
+          </div>
+          <button type="submit" class="btn-primary-pill">Send Message <i class="bi bi-send"></i></button>
+          <p class="form-success" id="contactSuccess" role="status" hidden><i class="bi bi-check-circle-fill"></i> Message sent. We'll get back to you shortly.</p>
+        </form>
+
+        <aside class="contact-side">
+          <div class="summary-card">
+            <h2>Delivery charges</h2>
+            <div class="summary-row"><span><i class="bi bi-geo-alt"></i> Lahore</span><strong>Rs. 200</strong></div>
+            <div class="summary-row"><span><i class="bi bi-geo-alt"></i> Sialkot</span><strong>Rs. 250</strong></div>
+            <p class="summary-note">Other cities are not available yet.</p>
+          </div>
+          <div class="bulk-card">
+            <h3>Restaurant or bulk order?</h3>
+            <p>Get special rates on 2kg packs and weekly supply.</p>
+            <a href="https://wa.me/923244444085" class="btn-dark-pill" target="_blank" rel="noopener"><i class="bi bi-whatsapp"></i> Chat on WhatsApp</a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="section faq-section">
+    <div class="container">
+      <div class="section-head section-head--center">
+        <div>
+          <span class="section-bar mx-auto" aria-hidden="true"></span>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+        </div>
+      </div>
+      <div class="accordion faq-list" id="faq">
+        <div class="accordion-item">
+          <h3 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="true">Which cities do you deliver to?</button></h3>
+          <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faq"><div class="accordion-body">We deliver only in Lahore (Rs. 200) and Sialkot (Rs. 250) right now.</div></div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false">How long does delivery take?</button></h3>
+          <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">Most orders are delivered within 24–48 hours after we confirm them on call.</div></div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" aria-expanded="false">Can I pay cash on delivery?</button></h3>
+          <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">Yes. You can also pay by JazzCash, EasyPaisa or bank transfer.</div></div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4" aria-expanded="false">How should I store the cheese?</button></h3>
+          <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">Keep it refrigerated at 2–6°C. Once opened, wrap it tightly and use within 7–10 days.</div></div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5" aria-expanded="false">What if my order arrives damaged?</button></h3>
+          <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">Send us a photo on WhatsApp within 24 hours and we'll replace it or refund you.</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <img src="images/logo-light.png" alt="Cheese Heaven – All Type Of Cheese" width="124" height="50" loading="lazy">
+      </div>
+
+      <div class="footer-newsletter">
+        <h2>Subscribe to our newsletter</h2>
+        <p>Get updates on new products, special deals and more!</p>
+        <form class="newsletter-form" id="newsletterForm" novalidate>
+          <label for="newsletterEmail" class="visually-hidden">Email address</label>
+          <input type="email" id="newsletterEmail" placeholder="Your email address" required>
+          <button type="submit">Subscribe</button>
+        </form>
+        <p class="newsletter-msg" id="newsletterMsg" role="status"></p>
+      </div>
+
+      <div class="footer-social">
+        <h2>Follow Us</h2>
+        <ul>
+          <li><a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a></li>
+          <li><a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a></li>
+          <li><a href="#" aria-label="TikTok"><i class="bi bi-tiktok"></i></a></li>
+          <li><a href="#" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Products</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <p>&copy; 2026 Cheese Heaven. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ MOBILE BOTTOM NAV ============ -->
+<nav class="bottom-nav" aria-label="Mobile navigation">
+  <a href="index.html"><i class="bi bi-house-door"></i><span>Home</span></a>
+  <a href="shop.html"><i class="bi bi-box-seam"></i><span>Products</span></a>
+  <a href="cart.html" class="cart-link"><i class="bi bi-cart3"></i><span>Cart</span><span class="cart-count js-cart-count">0</span></a>
+  <a href="#" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu"><i class="bi bi-list"></i><span>Menu</span></a>
+</nav>
+
+<div class="cart-toast" id="cartToast" role="status" aria-live="polite"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
